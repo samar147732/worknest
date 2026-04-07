@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1011078230012",
+    "project_id": "worknest-188f1",
+    "storage_bucket": "worknest-188f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011078230012:android:f694d25c3406a7dca38c79",
+        "android_client_info": {
+          "package_name": "com.example.worknest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011078230012-7lpmek2hlt1kp8ngi11colgg0qrpqbl1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBznDBxzjHipFvyEUqjnAE41AP9IjA6ePI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011078230012-7lpmek2hlt1kp8ngi11colgg0qrpqbl1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011078230012-3ci11klg4dcnistjg4nivbv9a2filkcn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.worknest"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
